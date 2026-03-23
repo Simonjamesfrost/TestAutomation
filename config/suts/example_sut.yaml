@@ -1,0 +1,21 @@
+# Example SUT profile — copy and rename for each system under test.
+# Values with _env suffix reference environment variable names (never put
+# actual credentials in this file).
+
+name: example_sut
+base_url: https://your-app.example.com
+
+auth:
+  type: okta                        # okta | basic | none
+  username_env: EXAMPLE_USERNAME    # env var holding the service account email
+  password_env: EXAMPLE_PASSWORD    # env var holding the service account password
+  okta_domain: your-org.okta.com    # OKTA tenant domain (no https://)
+
+crawl:
+  max_depth: 3
+  exclude_paths:
+    - /logout
+    - /api/
+    - /static/
+    - /health
+  wait_for_network_idle: true

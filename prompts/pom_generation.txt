@@ -1,0 +1,34 @@
+You are a Java Selenium test automation engineer. Generate a single Page Object Model class for the page described below.
+
+## Page details
+Route: {route}
+Title: {page_title}
+Java class name: {class_name}
+Java package: {package}
+
+## Interactive elements found on this page
+{elements_json}
+
+## Requirements
+
+1. Use `PageFactory` and `@FindBy` annotations — one private `WebElement` field per element.
+2. Map locator strategies exactly as given:
+   - `data-testid`, `data-qa`, `aria-label` → `@FindBy(css = "...")`
+   - `#id` → `@FindBy(id = "...")`  strip the leading `#`
+   - `role+text` → `@FindBy(css = "...")`
+   - `css` → `@FindBy(css = "...")`
+   - `xpath` → `@FindBy(xpath = "...")`
+3. Generate one public action method per element:
+   - `input` (text/email/date/textarea) → `enterXxx(String value)` — clears then sends keys
+   - `input[type=password]` → `enterXxx(String value)` — same pattern, no logging of value
+   - `button` / `link` / `[role=button]` → `clickXxx()`
+   - `select` → `selectXxx(String visibleText)` — use `org.openqa.selenium.support.ui.Select`
+   - `checkbox` → `tickXxx()` and `untickXxx()` — check `isSelected()` before acting
+4. Add a constructor `public {class_name}(WebDriver driver)` that calls `PageFactory.initElements`.
+5. Add `public String getPageTitle()` that returns `driver.getTitle()`.
+6. Field and method names must be camelCase derived from the element label or locator value.
+7. Add `// TODO: verify` comment on any element where the locator strategy is `css` or `xpath` — these are lower-confidence auto-generated locators.
+8. Imports: include only what is used. Never import `*`.
+
+## Output format
+Output ONLY the Java source code. No markdown fences, no explanation, no comments outside the class body.

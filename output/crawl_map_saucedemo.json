@@ -1,0 +1,701 @@
+{
+  "sut_name": "saucedemo",
+  "base_url": "https://www.saucedemo.com",
+  "crawled_at": "2026-03-20T10:33:19.194230",
+  "pages": [
+    {
+      "route": "/inventory.html",
+      "url": "https://www.saucedemo.com/inventory.html",
+      "title": "Swag Labs",
+      "elements": [
+        {
+          "element_type": "button",
+          "locator": "button",
+          "locator_strategy": "css",
+          "label": null,
+          "tag": "button",
+          "input_type": "button",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#inventory_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#about_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#logout_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#reset_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "select",
+          "locator": "select.product_sort_container",
+          "locator_strategy": "css",
+          "label": null,
+          "tag": "select",
+          "input_type": "select-one",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#item_4_img_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#item_4_title_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "button",
+          "locator": "#add-to-cart-sauce-labs-backpack",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "button",
+          "input_type": "submit",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#item_0_img_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#item_0_title_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "button",
+          "locator": "#add-to-cart-sauce-labs-bike-light",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "button",
+          "input_type": "submit",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#item_1_img_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#item_1_title_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "button",
+          "locator": "#add-to-cart-sauce-labs-bolt-t-shirt",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "button",
+          "input_type": "submit",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#item_5_img_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#item_5_title_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "button",
+          "locator": "#add-to-cart-sauce-labs-fleece-jacket",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "button",
+          "input_type": "submit",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#item_2_img_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#item_2_title_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "button",
+          "locator": "#add-to-cart-sauce-labs-onesie",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "button",
+          "input_type": "submit",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#item_3_img_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#item_3_title_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "button",
+          "locator": "#add-to-cart-test.allthethings()-t-shirt-(red)",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "button",
+          "input_type": "submit",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "a",
+          "locator_strategy": "css",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        }
+      ],
+      "screenshot_path": "output/evidence/saucedemo/20260320_103318/inventory.html.png",
+      "crawled_at": "2026-03-20T10:34:53.913118"
+    },
+    {
+      "route": "/cart.html",
+      "url": "https://www.saucedemo.com/cart.html",
+      "title": "Swag Labs",
+      "elements": [
+        {
+          "element_type": "button",
+          "locator": "button",
+          "locator_strategy": "css",
+          "label": null,
+          "tag": "button",
+          "input_type": "button",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#inventory_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#about_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#logout_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#reset_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "button",
+          "locator": "#continue-shopping",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "button",
+          "input_type": "submit",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "button",
+          "locator": "#checkout",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "button",
+          "input_type": "submit",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "a",
+          "locator_strategy": "css",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        }
+      ],
+      "screenshot_path": "output/evidence/saucedemo/20260320_103318/cart.html.png",
+      "crawled_at": "2026-03-20T10:34:54.489168"
+    },
+    {
+      "route": "/checkout-step-one.html",
+      "url": "https://www.saucedemo.com/checkout-step-one.html",
+      "title": "Swag Labs",
+      "elements": [
+        {
+          "element_type": "button",
+          "locator": "button",
+          "locator_strategy": "css",
+          "label": null,
+          "tag": "button",
+          "input_type": "button",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#inventory_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#about_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#logout_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#reset_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "input",
+          "locator": "#first-name",
+          "locator_strategy": "id",
+          "label": "First Name",
+          "tag": "input",
+          "input_type": "text",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "input",
+          "locator": "#last-name",
+          "locator_strategy": "id",
+          "label": "Last Name",
+          "tag": "input",
+          "input_type": "text",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "input",
+          "locator": "#postal-code",
+          "locator_strategy": "id",
+          "label": "Zip/Postal Code",
+          "tag": "input",
+          "input_type": "text",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "button",
+          "locator": "#cancel",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "button",
+          "input_type": "submit",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "button",
+          "locator": "#continue",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "input",
+          "input_type": "submit",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "a",
+          "locator_strategy": "css",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        }
+      ],
+      "screenshot_path": "output/evidence/saucedemo/20260320_103318/checkout-step-one.html.png",
+      "crawled_at": "2026-03-20T10:34:55.090197"
+    },
+    {
+      "route": "/checkout-step-two.html",
+      "url": "https://www.saucedemo.com/checkout-step-two.html",
+      "title": "Swag Labs",
+      "elements": [
+        {
+          "element_type": "button",
+          "locator": "button",
+          "locator_strategy": "css",
+          "label": null,
+          "tag": "button",
+          "input_type": "button",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#inventory_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#about_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#logout_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#reset_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "button",
+          "locator": "#cancel",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "button",
+          "input_type": "submit",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "button",
+          "locator": "#finish",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "button",
+          "input_type": "submit",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "a",
+          "locator_strategy": "css",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        }
+      ],
+      "screenshot_path": "output/evidence/saucedemo/20260320_103318/checkout-step-two.html.png",
+      "crawled_at": "2026-03-20T10:34:55.693281"
+    },
+    {
+      "route": "/checkout-complete.html",
+      "url": "https://www.saucedemo.com/checkout-complete.html",
+      "title": "Swag Labs",
+      "elements": [
+        {
+          "element_type": "button",
+          "locator": "button",
+          "locator_strategy": "css",
+          "label": null,
+          "tag": "button",
+          "input_type": "button",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#inventory_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#about_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#logout_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "#reset_sidebar_link",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "button",
+          "locator": "#back-to-products",
+          "locator_strategy": "id",
+          "label": null,
+          "tag": "button",
+          "input_type": "submit",
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        },
+        {
+          "element_type": "link",
+          "locator": "a",
+          "locator_strategy": "css",
+          "label": null,
+          "tag": "a",
+          "input_type": null,
+          "is_required": false,
+          "in_shadow_dom": false,
+          "notes": null
+        }
+      ],
+      "screenshot_path": "output/evidence/saucedemo/20260320_103318/checkout-complete.html.png",
+      "crawled_at": "2026-03-20T10:34:56.271462"
+    }
+  ]
+}

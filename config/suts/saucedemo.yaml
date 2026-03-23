@@ -1,0 +1,23 @@
+name: saucedemo
+base_url: https://www.saucedemo.com
+
+auth:
+  type: basic
+  username_env: SAUCEDEMO_USERNAME
+  password_env: SAUCEDEMO_PASSWORD
+  username_selector: "#user-name"
+  password_selector: "#password"
+  submit_selector: "#login-button"
+  success_url_fragment: inventory.html
+
+crawl:
+  max_depth: 2
+  exclude_paths:
+    - /logout
+  # SPA fallback — routes the click-discovery might not reach
+  known_routes:
+    - /inventory.html
+    - /cart.html
+    - /checkout-step-one.html
+    - /checkout-step-two.html
+    - /checkout-complete.html
